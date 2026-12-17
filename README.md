@@ -15,7 +15,7 @@
 
 # Hi I'm Raj! 👋🏽
 
-I build and assess geospatial, climate risk, and real-time platforms. I'm cofounder and CTO of [AreaHub](https://areahub.com), technical lead at [Watchtower](https://yourwatchtower.com), and previously cofounded [Novvum](https://novvum.io), a software consultancy that delivered for 100+ clients, including Apple and TikTok.
+I build and assess geospatial, climate risk, and real-time platforms. I'm cofounder and CTO of [AreaHub](https://areahub.com), technical lead at [Watchtower](https://yourwatchtower.com), and previously cofounded [Novvum](https://novvum.io), a software consultancy that delivered for 100+ clients (including Fortune 500s).
 
 These days I also take on **technical due diligence** and **fractional CTO** engagements: walking into someone else's platform and figuring out what to keep, fix, or rebuild.
 
